@@ -1,9 +1,9 @@
 {
   "AUTH_METHOD": "bearer",
-  "ANTHROPIC_BASE_URL": "http://localhost:20128/v1",
-  "ANTHROPIC_DEFAULT_HAIKU_MODEL": "models/gpt-6-luna",
-  "ANTHROPIC_DEFAULT_SONNET_MODEL": "models/gpt-6-luna",
-  "ANTHROPIC_DEFAULT_OPUS_MODEL": "models/gpt-6-sol-medium",
-  "ANTHROPIC_DEFAULT_FABLE_MODEL": "models/gpt-6-sol-xhigh",
-  "CLAUDE_CODE_SUBAGENT_MODEL": "models/gpt-6-luna"
+  "ANTHROPIC_BASE_URL": "http://localhost:20128",
+  "ANTHROPIC_DEFAULT_HAIKU_MODEL": "models/deepseek-v4.1-flash",
+  "ANTHROPIC_DEFAULT_SONNET_MODEL": "models/muse-ember-1.1",
+  "ANTHROPIC_DEFAULT_OPUS_MODEL": "models/muse-ember-1.1",
+  "ANTHROPIC_DEFAULT_FABLE_MODEL": "models/muse-ember-1.1",
+  "CLAUDE_CODE_SUBAGENT_MODEL": "models/muse-ember-1.1"
 }

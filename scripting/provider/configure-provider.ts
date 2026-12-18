@@ -214,9 +214,7 @@ const program = new Command();
 
 program
   .name('configure-provider')
-  .description(
-    'Configura el proveedor de Claude Code para usar Anthropic, MiniMax, Ollama, OpenCode, OpenRouter o Xiaomi.',
-  )
+  .description('Configura el proveedor de Claude Code desde routing/providers/<proveedor>.')
   .argument('[provider]', 'Proveedor a configurar', 'default')
   .option('--show-current', 'Muestra las variables de entorno actuales y sale')
   .option('--dry-run', 'Simula la ejecución sin modificar el entorno')

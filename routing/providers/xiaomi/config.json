@@ -1,8 +1,0 @@
-{
-  "AUTH_METHOD": "bearer",
-  "ANTHROPIC_BASE_URL": "https://token-plan-sgp.xiaomimimo.com/anthropic",
-  "ANTHROPIC_DEFAULT_HAIKU_MODEL": "models/mimo-v2-omni",
-  "ANTHROPIC_DEFAULT_SONNET_MODEL": "models/mimo-v2-5",
-  "ANTHROPIC_DEFAULT_OPUS_MODEL": "models/mimo-v2-5-pro",
-  "CLAUDE_CODE_SUBAGENT_MODEL": "models/mimo-v2-5"
-}

@@ -24,6 +24,16 @@ export async function proxyRoutes(fastify: FastifyInstance, opts: { deps: ProxyD
     delete headers['accept-encoding'];
     headers['accept-encoding'] = 'identity';
 
+    // OpenCode Go exige `x-opencode-session` estable por conversación. Se deriva
+    // de la sesión nativa antes de que la auditoría la elimine del reenvío; un
+    // valor explícito del cliente siempre prevalece.
+    if (!headers['x-opencode-session']) {
+      const rawSession = headers['x-cc-audit-session'] ?? headers['x-claude-code-session-id'];
+      const rawValue = Array.isArray(rawSession) ? rawSession[0] : rawSession;
+      const sesId = rawValue?.replace(/[^A-Za-z0-9]/g, '');
+      if (sesId) headers['x-opencode-session'] = `ses_${sesId}`;
+    }
+
     if (deps.config.PROXY_UNREDACT_THINKING) {
       const betaHeader = headers['anthropic-beta'];
       if (typeof betaHeader === 'string' && betaHeader.includes('redact-thinking-2026-02-12')) {
